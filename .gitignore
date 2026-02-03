@@ -1,0 +1,8 @@
+#python virtual environment
+.venv/
+
+#python compile files
+__pycache__
+
+#used for learning
+notes.txt
