@@ -1,5 +1,7 @@
 #python virtual environment
 .venv/
+.env/
+.env/local
 
 #python compile files
 __pycache__
